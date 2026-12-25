@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-coral: #F26B6B;
+  --color-coral-hover: #E05555;
+  --color-blush: #FDECEC;
+  --color-gold: #C9A227;
+  --color-charcoal: #1F2937;
+  --color-warm-gray: #FAFAF8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Smooth infinite horizontal marquee for customer reviews */
+@keyframes reviews-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-reviews-marquee {
+  display: flex;
+  width: max-content;
+  animation: reviews-marquee 65s linear infinite;
+  will-change: transform;
+}
+
+.reviews-marquee-wrapper:hover .animate-reviews-marquee,
+.reviews-marquee-wrapper:focus-within .animate-reviews-marquee,
+.reviews-marquee-paused {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-reviews-marquee {
+    animation: none !important;
+    width: auto;
+  }
+}

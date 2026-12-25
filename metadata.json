@@ -1,0 +1,8 @@
+{
+  "name": "Ivory events",
+  "description": "Ivory Events in Katrap, Badlapur East. Rated 5.0★ on Google (44 reviews) for birthday decor, baby showers, engagements, mehndi setups, and floral event styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
